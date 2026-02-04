@@ -1,0 +1,23 @@
+.box {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 350px;
+  margin-top: 20px;
+}
+
+.box input {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 6px;
+}
+
+.box button {
+  padding: 6px 12px;
+}
+.nav a {
+  margin-right: 20px;   /* 👈 THIS CREATES GAP */
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
